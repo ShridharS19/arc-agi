@@ -1,0 +1,7 @@
+hydra-core
+omegaconf
+tqdm
+numpy
+xarray
+zarr
+pytest
